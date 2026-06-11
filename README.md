@@ -97,6 +97,11 @@ npm run dev
 
 To stop the servers, press Ctrl+C in each terminal window.
 
+## Remote Access
+
+To run the servers on one machine and open the app from another machine's browser, see [docs/remote-access.md](docs/remote-access.md). The servers already listen on all interfaces; the remaining step is a one-time firewall allowance on the host,
+covered there for Linux, Windows, and macOS.
+
 ---
 
 **Note:** Demo application with in-memory data. Not production-ready without database, authentication, and security implementation.
