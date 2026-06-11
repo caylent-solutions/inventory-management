@@ -151,15 +151,17 @@ export default {
       try {
         this.loading = true
 
+        const apiBaseUrl = `${window.location.protocol}//${window.location.hostname}:8001/api`
+
         // Fetch quarterly data
         console.log('Fetching quarterly data...')
-        const quarterlyResponse = await axios.get('http://localhost:8001/api/reports/quarterly')
+        const quarterlyResponse = await axios.get(`${apiBaseUrl}/reports/quarterly`)
         this.quarterlyData = quarterlyResponse.data
         console.log('Quarterly data:', this.quarterlyData)
 
         // Fetch monthly data
         console.log('Fetching monthly data...')
-        const monthlyResponse = await axios.get('http://localhost:8001/api/reports/monthly-trends')
+        const monthlyResponse = await axios.get(`${apiBaseUrl}/reports/monthly-trends`)
         this.monthlyData = monthlyResponse.data
         console.log('Monthly data:', this.monthlyData)
 
